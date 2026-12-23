@@ -2,7 +2,7 @@ project('colord-gtk', 'c',
   version : '0.3.2',
   license : 'LGPL-2.1+',
   meson_version : '>=0.46.0',
-  default_options : ['c_std=c99']
+  default_options : ['c_std=c99', 'warning_level=2']
 )
 
 colord_gtk_version = meson.project_version()
@@ -49,7 +49,6 @@ test_args = [
   '-Wclobbered',
   '-Wdeclaration-after-statement',
   '-Wempty-body',
-  '-Wextra',
   '-Wformat=2',
   '-Wformat-nonliteral',
   '-Wformat-security',
